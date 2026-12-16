@@ -80,4 +80,5 @@
 # --platform=linux/arm64 ubuntu:20.04
 #--platform=linux/arm64 nvidia/cuda:12.1.1-cudnn8-devel-ubuntu20.04
 #nginx:1.31.10-alpine
-docker.io/projecthami/hami:v2.8.3
+#docker.io/projecthami/hami:v2.8.3
+node:24.22.1-bookworm
